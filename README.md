@@ -1,2 +1,9 @@
-# PrecisionMarkets-Legal
-Legal documents for the PrecisionMarkets Discord application, including Terms of Service and Privacy Policy.
+# PrecisionMarkets – Legal
+
+This repository contains the official legal documentation for the PrecisionMarkets Discord application.
+
+## Documents
+- Terms of Service
+- Privacy Policy
+
+These documents are publicly accessible for compliance with Discord verification requirements.
